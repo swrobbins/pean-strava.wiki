@@ -1,1 +1,1 @@
-Welcome to the mean-strava wiki!
+Welcome to the pean-strava wiki!
