@@ -47,4 +47,4 @@ Adding "--inspect=0.0.0.0:9229" causes Node to start in debug mode
   "scripts": {
     "start": "nodemon --inspect=0.0.0.0:9229 server.js"
   },
-\\\
+```
